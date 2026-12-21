@@ -200,7 +200,7 @@ _b.INTRO_CONCEPTOS = CFG.get("intro_conceptos", _b.INTRO_CONCEPTOS)
 _b.INTRO_BASE = CFG.get("intro_base", _b.INTRO_BASE)
 
 LOGO = ('<svg class="logo" width="40" height="40" viewBox="0 0 48 48" aria-hidden="true">'
-        '<path class="logo-gota" d="M24 8.44 C26.31 13.06, 30.6 17.02, 30.6 20.65 A6.6 6.6 0 0 1 17.4 20.65 C17.4 17.02, 21.69 13.06, 24 8.44 Z"/><ellipse class="logo-anillo" cx="24" cy="39" rx="7" ry="2.4"/><ellipse class="logo-anillo" cx="24" cy="39" rx="15" ry="5"/><path class="logo-pingarata" d="M8 7.8 C8.7 9.2, 10 10.4, 10 11.5 A2 2 0 0 1 6 11.5 C6 10.4, 7.3 9.2, 8 7.8 Z"/><path class="logo-pingarata" d="M40 9.8 C40.7 11.2, 42 12.4, 42 13.5 A2 2 0 0 1 38 13.5 C38 12.4, 39.3 11.2, 40 9.8 Z"/></svg>')
+        '<path class="logo-pingarata" d="M13 8.16 C13.84 9.84, 15.4 11.28, 15.4 12.6 A2.4 2.4 0 0 1 10.6 12.6 C10.6 11.28, 12.16 9.84, 13 8.16 Z"/><path class="logo-pingarata" d="M20 16.56 C21.19 18.94, 23.4 20.98, 23.4 22.85 A3.4 3.4 0 0 1 16.6 22.85 C16.6 20.98, 18.81 18.94, 20 16.56 Z"/><path class="logo-gota" d="M29 21.36 C30.89 25.14, 34.4 28.38, 34.4 31.35 A5.4 5.4 0 0 1 23.6 31.35 C23.6 28.38, 27.11 25.14, 29 21.36 Z"/><ellipse class="logo-anillo" cx="31" cy="42" rx="6" ry="1.8"/><ellipse class="logo-anillo" cx="31" cy="42" rx="13" ry="3.8"/></svg>')
 
 ICONO_BUSCAR = ('<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
                 'stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>')

@@ -21,7 +21,7 @@ Muchos textos usan el mismo ejemplo: **la moneda cuántica de Ana**, que sale ro
 
 ## El logo
 
-Una pingarata de oro y los anillos que hace al caer en un charco: el cuanto y su onda. Las dos gotas azules son las que siguen cayendo.
+Varias pingarates que caen una tras otra, cada vez más grandes, hasta la de oro, que toca el charco y abre sus anillos: muchas gotas que, juntas, forman algo, y el cuanto con su onda.
 
 ## Licencia
 
