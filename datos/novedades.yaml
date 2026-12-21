@@ -1,1 +1,6 @@
-
+# Novedades de la página que no son artículos: secciones nuevas y cambios en la base.
+# Salen arriba a la derecha (barra lateral) y en /novedades/. Tipos: Sección, Base.
+- {fecha: 2026-12-21, tipo: Sección, texto: "Abre Les Pingarates, el blog sobre la mecánica cuántica y lo que dice de la realidad", enlace: /articulos/que-son-les-pingarates/}
+- {fecha: 2026-12-21, tipo: Base, texto: "El libro ya se puede leer entero: 17 capítulos en tres partes", enlace: /libro/}
+- {fecha: 2026-12-21, tipo: Base, texto: "32 preguntas abiertas, con las posturas enfrentadas y sus fuentes", enlace: /preguntas/}
+- {fecha: 2026-12-21, tipo: Base, texto: "68 conceptos explicados, de la A a la Z", enlace: /conceptos/}
