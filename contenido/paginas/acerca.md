@@ -7,6 +7,7 @@ Una *pingarata*, en asturiano, es una gota (de *pingar*, gotear). La mecánica c
 ## Qué encontrarás aquí
 
 - **Artículos**: explicaciones de fondo, con ejemplos de la vida diaria.
+- **Noticias**: resultados científicos recientes, siempre con el enlace al trabajo original y con lo que no demuestran.
 - **El libro**: lo que dice la mecánica cuántica, sus interpretaciones y las preguntas filosóficas que abre, capítulo a capítulo.
 - **Conceptos**: las ideas clave, cada una con su explicación completa y sus relaciones.
 - **Preguntas abiertas**: los debates sin respuesta establecida, con las posturas enfrentadas.

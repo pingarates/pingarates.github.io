@@ -265,8 +265,13 @@ def tarjeta(e):
 
 def fila_noticia(n):
     etiqueta = n["etiquetas"][0] if n["etiquetas"] else ""
-    return (f'<a class="noticia" href="{n["url"]}"><span class="noticia-fecha">{n["publicada"].day} {MES_CORTO[n["publicada"].month - 1]}</span>'
-            f'<span class="noticia-texto">{esc(n["titulo"])}</span>'
+    # Noticias: la fecha del hallazgo (no la de publicación en el blog) y de dónde sale.
+    f = n["fecha"] if n["tipo"] == "noticias" else n["publicada"]
+    anio = f" {f.year}" if f.year != HOY.year else ""
+    origen = " · ".join(esc(n[k]) for k in ("fuente", "revision") if n.get(k))
+    return (f'<a class="noticia" href="{n["url"]}"><span class="noticia-fecha">{f.day} {MES_CORTO[f.month - 1]}{anio}</span>'
+            f'<span class="noticia-texto">{esc(n["titulo"])}'
+            + (f'<span class="noticia-origen">{origen}</span>' if origen else "") + "</span>"
             + (f'<span class="etiqueta">{esc(etiqueta)}</span>' if etiqueta else "") + "</a>")
 
 
@@ -344,7 +349,7 @@ def seo(ruta_rel, contenido):
                 desc = esc(texto)
                 break
         else:
-            desc = esc(f"{html.unescape(titulo).split(' · ')[0]}, en L'Allindiaor: {CFG['descripcion'][0].lower()}{CFG['descripcion'][1:]}")
+            desc = esc(f"{html.unescape(titulo).split(' · ')[0]}, en {CFG['titulo']}: {CFG['descripcion'][0].lower()}{CFG['descripcion'][1:]}")
     plano = html.unescape(desc)
     if len(plano) > 160:
         plano = plano[:157].rsplit(" ", 1)[0].rstrip(",;:.") + "…"
@@ -479,17 +484,20 @@ def main():
     for e in todas:
         etq = "".join(f'<a class="etiqueta" href="/etiquetas/{slug(t)}/">{esc(t)}</a>' for t in e["etiquetas"])
         seccion = "Artículos" if e["tipo"] == "articulos" else "Noticias"
+        origen = " · ".join(esc(e[k]) for k in ("fuente", "revision") if e.get(k))
+        origen = f'<p class="origen-noticia"><strong>De dónde sale:</strong> {origen}</p>' if origen else ""
+        sale = (f' · publicada aquí el {fecha_larga(e["publicada"])}' if e["publicada"] != e["fecha"] else "")
         cuerpo = f"""<article class="entrada">
 <nav class="miga" aria-label="Ruta"><a href="/{e['tipo']}/">{seccion}</a>{(' · ' + esc(e['categoria'])) if e.get('categoria') else ''}</nav>
 <h1 class="titulo-entrada">{esc(e['titulo'])}</h1>
 {f'<p class="entradilla">{esc(e["resumen"])}</p>' if e['resumen'] else ''}
-<div class="meta">Por {esc(CFG['autor'])} · <time datetime="{e['fecha'].isoformat()}">{fecha_larga(e['fecha'])}</time> · {e['minutos']} min de lectura</div>
-<div class="prosa">{e['html']}</div>
+<div class="meta">Por {esc(CFG['autor'])} · <time datetime="{e['fecha'].isoformat()}">{fecha_larga(e['fecha'])}</time>{sale} · {e['minutos']} min de lectura</div>
+{origen}<div class="prosa">{e['html']}</div>
 <div class="nube pie-entrada">{etq}</div></article>"""
         url_e = CFG["url"].rstrip("/") + e["url"]
         ld = {"@context": "https://schema.org", "@type": "NewsArticle" if e["tipo"] == "noticias" else "Article",
-              "headline": e["titulo"], "description": e["resumen"], "datePublished": e["fecha"].isoformat(),
-              "dateModified": e["fecha"].isoformat(), "inLanguage": "es", "mainEntityOfPage": url_e,
+              "headline": e["titulo"], "description": e["resumen"], "datePublished": e["publicada"].isoformat(),
+              "dateModified": e["publicada"].isoformat(), "inLanguage": "es", "mainEntityOfPage": url_e,
               "image": CFG["url"].rstrip("/") + "/compartir.png",
               "author": {"@type": "Organization", "name": CFG["autor"], "url": CFG["url"]},
               "publisher": {"@type": "Organization", "name": CFG["titulo"],
@@ -499,7 +507,7 @@ def main():
         html_e = html_e.replace("</head>", '<script type="application/ld+json">'
                                 + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>\n</head>", 1)
         escribir(f"{e['tipo']}/{e['slug']}/index.html", html_e)
-        PAGINAS[url_e] = e["fecha"].isoformat()
+        PAGINAS[url_e] = e["publicada"].isoformat()
 
     # Listados
     escribir("articulos/index.html", pagina("Artículos",
@@ -511,7 +519,7 @@ def main():
              + '<div class="lista-noticias">' + "".join(fila_novedad(i) for i in cargar_novedades(noticias)) + "</div>",
              "/novedades/", lateral=lat))
     escribir("noticias/index.html", pagina("Noticias",
-             cabecera_seccion("Noticias", "/novedades/", "Novedades de la página →", nivel="h1") + '<div class="lista-noticias">' + "".join(fila_noticia(n) for n in noticias) + "</div>",
+             cabecera_seccion("Noticias", "/novedades/", "Novedades de la página →", nivel="h1") + f'<p class="leyenda">{esc(CFG.get("intro_noticias", ""))}</p>' + '<div class="lista-noticias">' + "".join(fila_noticia(n) for n in noticias) + "</div>",
              "/noticias/", lateral=lat))
 
     indice_base = base.construir(escribir, pagina, cabecera_seccion, lat) if base.ok else []

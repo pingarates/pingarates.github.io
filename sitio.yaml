@@ -11,6 +11,7 @@ licencia: "CC BY 4.0"
 menu:
   - {nombre: Inicio, url: /}
   - {nombre: Artículos, url: /articulos/}
+  - {nombre: Noticias, url: /noticias/}
   - {nombre: El libro, url: /libro/}
   - {nombre: Conceptos, url: /conceptos/}
   - {nombre: Preguntas abiertas, url: /preguntas/}
@@ -24,6 +25,7 @@ empieza_aqui:
   - {texto: "Las preguntas abiertas", url: /preguntas/}
   - {texto: "El libro, capítulo a capítulo", url: /libro/}
 texto_base: "El libro por capítulos, conceptos, preguntas abiertas con sus posturas, autores y fuentes, enlazados entre sí."
+intro_noticias: "Resultados recientes sobre la mecánica cuántica, elegidos por lo que aportan. Cada noticia enlaza el trabajo original, dice si lo han revisado otros científicos y explica también lo que no demuestra. La fecha es la del trabajo."
 intro_conceptos: "ideas clave para entender la mecánica cuántica, sus interpretaciones y lo que dice de la realidad, cada una con su explicación y sus fuentes."
 intro_base: "Todo lo que vamos aprendiendo, ordenado y enlazado: el libro, los conceptos, las preguntas abiertas con las posturas enfrentadas, los autores y las fuentes de las que sale cada cosa."
 # Estadísticas sin cookies (GoatCounter). Vacío: sin estadísticas.

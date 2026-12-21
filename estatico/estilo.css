@@ -265,3 +265,6 @@ section+section{margin-top:28px}
 .pregunta-portada{padding:18px;border-radius:14px;border:1px solid var(--linea);background:var(--suave);display:flex;flex-direction:column;gap:10px}
 .pregunta-portada p{margin:0;font-size:15px;line-height:1.5}.pregunta-n{font-weight:700;font-size:13px;color:var(--violeta)}
 .pregunta-portada .meta{font-size:13px;color:var(--tenue)}
+/* Noticias: de dónde sale cada una */
+.noticia-origen{display:block;margin-top:3px;font-size:13px;color:var(--tenue)}
+.origen-noticia{margin:14px 0 0;padding:10px 14px;border-left:3px solid var(--oro);background:var(--suave);border-radius:0 10px 10px 0;font-size:14.5px;color:var(--tinta2)}

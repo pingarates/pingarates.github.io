@@ -33,6 +33,10 @@ Texto en Markdown...
 Los enlaces a la base se escriben como en la base (`[estado relativo](#c-estado-relativo)`, `[capítulo](#g-everett)`, `[pregunta 2](#p-2)`) y llevan a la página de esa ficha en el blog;
 las figuras, como `![Pie de figura](figuras/nombre.svg)`; las citas, `[@Autor 2024]`.
 
+### Noticias
+
+Van en `contenido/noticias/` con dos campos más: `fuente` (la revista o el repositorio) y `revision` («revisado por pares» o «prepublicación, sin revisar por pares»). `fecha` es la del trabajo y `publicada`, el día en que sale en el blog. Criterios: se parte del trabajo original y no de lo que cuenta la prensa, se enlaza siempre, y cada noticia tiene tres partes: «Qué han hecho», «Qué significa» y «Qué no dice».
+
 ## Traer cambios de la base de conocimiento
 
 ```
@@ -70,6 +74,6 @@ Una entrada con `fecha` futura no se publica hasta ese día: el sitio se reconst
 
 ## Novedades
 
-La portada muestra las noticias cuando las haya (ahora no hay ninguna y «Noticias» no está en el menú). La página /novedades/ (enlazada desde Noticias) mezcla las noticias (se añaden solas) con las novedades de la página que no son artículos: fichas o capítulos de la base actualizados, predicciones y secciones nuevas. Esas se escriben a mano en `datos/novedades.yaml` (fecha, tipo Base/Sección/Predicción, texto breve para el público y enlace). Después de cada cambio en la base, añade allí una línea.
+La portada muestra las seis últimas noticias y «Noticias» está en el menú. La página /novedades/ (enlazada desde Noticias) mezcla las noticias (se añaden solas) con las novedades de la página que no son artículos: fichas o capítulos de la base actualizados, predicciones y secciones nuevas. Esas se escriben a mano en `datos/novedades.yaml` (fecha, tipo Base/Sección/Predicción, texto breve para el público y enlace). Después de cada cambio en la base, añade allí una línea.
 
 El destacado de la portada es siempre el artículo más reciente (a igual fecha, el fijado); la presentación queda en «Empieza aquí».
