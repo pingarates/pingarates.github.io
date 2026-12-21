@@ -1,0 +1,29 @@
+---
+titulo: Acerca de Les Pingarates
+resumen: Qué es este blog, cómo trabaja y de dónde salen sus contenidos.
+---
+Una *pingarata*, en asturiano, es una gota (de *pingar*, gotear). La mecánica cuántica describe un mundo hecho de gotas: porciones diminutas que nadie ve de una en una, pero de las que sale todo lo demás, desde la química de nuestro cuerpo hasta el chip del móvil. **Les Pingarates** son gotas de conocimiento que, juntas, forman la mecánica cuántica. El blog cuenta qué dice esa teoría, cómo se descubrió, qué tecnologías ha hecho posibles y qué preguntas deja abiertas sobre la realidad, con rigor, con fuentes y sin esoterismo.
+
+## Qué encontrarás aquí
+
+- **Artículos**: explicaciones de fondo, con ejemplos de la vida diaria.
+- **El libro**: lo que dice la mecánica cuántica, sus interpretaciones y las preguntas filosóficas que abre, capítulo a capítulo.
+- **Conceptos**: las ideas clave, cada una con su explicación completa y sus relaciones.
+- **Preguntas abiertas**: los debates sin respuesta establecida, con las posturas enfrentadas.
+- **Autores y fuentes**: quién propone cada idea y dónde lo publicó.
+
+## Cómo trabajamos
+
+Cada afirmación lleva su fuente, y distinguimos lo que dice la física, que comparten todas las interpretaciones, de lo que añade cada una. Las interpretaciones, de Copenhague a los muchos mundos, aparecen todas, con sus argumentos y sus objeciones.
+
+Muchos textos usan el mismo ejemplo: **la moneda cuántica de Ana**, que sale roja con un peso de 0,64 y verde con un peso de 0,36.
+
+## El logo
+
+Una pingarata de oro y los anillos que hace al caer en un charco: el cuanto y su onda. Las dos gotas azules son las que siguen cayendo.
+
+## Licencia
+
+Los textos y las figuras se publican bajo licencia [Creative Commons Reconocimiento 4.0](https://creativecommons.org/licenses/by/4.0/deed.es): puedes copiarlos y adaptarlos citando a Les Pingarates.
+
+*Fechu n'Asturies.*

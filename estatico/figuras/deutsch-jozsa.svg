@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 575" role="img" aria-labelledby="dj-t dj-d" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="14" xmlns:c2pa="http://c2pa.org/manifest">
+<title id="dj-t">El algoritmo de Deutsch-Jozsa con cuatro cajones</title>
+<desc id="dj-d">Arriba, el circuito: dos qubits empiezan en 0, pasan por una puerta H, por la caja negra y por otra puerta H, y se miden. Debajo, lo que hay en cada paso para los dos casos. Tras el paso 1, los cuatro términos tienen amplitud +0,5. Tras la consulta, todos siguen en +0,5 si los cajones son iguales, y quedan +, +, −, − si son mitad y mitad. Al medir, con cajones iguales sale siempre 00; con mitad y mitad sale siempre 10 y nunca 00. Si el aire registrara qué término es cada uno, saldría cada resultado una de cada cuatro veces en los dos casos.</desc>
+<g fill="currentColor">
+<text x="14" y="24" font-weight="600">a) El circuito: una sola consulta a la caja negra</text>
+<line x1="95" y1="62" x2="192.5" y2="62" stroke="currentColor" stroke-width="1.5"/>
+<line x1="222.5" y1="62" x2="337.5" y2="62" stroke="currentColor" stroke-width="1.5"/>
+<line x1="457.5" y1="62" x2="512.5" y2="62" stroke="currentColor" stroke-width="1.5"/>
+<line x1="542.5" y1="62" x2="576.5" y2="62" stroke="currentColor" stroke-width="1.5"/>
+<text x="89" y="67" text-anchor="end">|0⟩</text>
+<line x1="95" y1="102" x2="192.5" y2="102" stroke="currentColor" stroke-width="1.5"/>
+<line x1="222.5" y1="102" x2="337.5" y2="102" stroke="currentColor" stroke-width="1.5"/>
+<line x1="457.5" y1="102" x2="512.5" y2="102" stroke="currentColor" stroke-width="1.5"/>
+<line x1="542.5" y1="102" x2="576.5" y2="102" stroke="currentColor" stroke-width="1.5"/>
+<text x="89" y="107" text-anchor="end">|0⟩</text>
+<rect x="192.5" y="49.0" width="30" height="26" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="207.5" y="67" text-anchor="middle" font-size="15" font-weight="600">H</text>
+<rect x="512.5" y="49.0" width="30" height="26" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="527.5" y="67" text-anchor="middle" font-size="15" font-weight="600">H</text>
+<rect x="192.5" y="89.0" width="30" height="26" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="207.5" y="107" text-anchor="middle" font-size="15" font-weight="600">H</text>
+<rect x="512.5" y="89.0" width="30" height="26" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="527.5" y="107" text-anchor="middle" font-size="15" font-weight="600">H</text>
+<rect x="337.5" y="49.0" width="120" height="66" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="397.5" y="87" text-anchor="middle" font-size="14" font-weight="600">caja negra</text>
+<text x="397.5" y="104" text-anchor="middle" font-size="12">pone el signo</text>
+<rect x="576.5" y="49" width="32" height="26" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<path d="M582.5,68 A11,11 0 0 1 602.5,68" fill="none" stroke="currentColor" stroke-width="1.3"/>
+<line x1="592.5" y1="68" x2="600.5" y2="55" stroke="currentColor" stroke-width="1.3"/>
+<rect x="576.5" y="89" width="32" height="26" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<path d="M582.5,108 A11,11 0 0 1 602.5,108" fill="none" stroke="currentColor" stroke-width="1.3"/>
+<line x1="592.5" y1="108" x2="600.5" y2="95" stroke="currentColor" stroke-width="1.3"/>
+<text x="232.5" y="182" text-anchor="middle" font-size="13" font-weight="600">1. superposición</text>
+<text x="397.5" y="182" text-anchor="middle" font-size="13" font-weight="600">2. consulta</text>
+<text x="562.5" y="182" text-anchor="middle" font-size="13" font-weight="600">3. interferencia y medida</text>
+<text x="727.5" y="182" text-anchor="middle" font-size="13" font-weight="600">si el aire se entera</text>
+<line x1="315" y1="168" x2="315" y2="535" stroke="currentColor" stroke-opacity="0.25" stroke-dasharray="4 4"/>
+<line x1="480" y1="168" x2="480" y2="535" stroke="currentColor" stroke-opacity="0.25" stroke-dasharray="4 4"/>
+<line x1="645" y1="168" x2="645" y2="535" stroke="currentColor" stroke-opacity="0.25" stroke-dasharray="4 4"/>
+<text x="727.5" y="88" text-anchor="middle" font-size="12">(decoherencia</text>
+<text x="727.5" y="104" text-anchor="middle" font-size="12">antes de medir)</text>
+<text x="14" y="160" font-weight="600">b) Lo que hay en cada paso</text>
+<text x="232.5" y="200" text-anchor="middle" font-size="12">amplitud de cada término</text>
+<text x="397.5" y="200" text-anchor="middle" font-size="12">amplitud con su signo</text>
+<text x="562.5" y="200" text-anchor="middle" font-size="12">probabilidad al medir</text>
+<text x="727.5" y="200" text-anchor="middle" font-size="12">probabilidad al medir</text>
+<text x="14" y="278" font-weight="600">Todos iguales</text>
+<text x="14" y="296" font-size="13">cajones 0, 0, 0, 0</text>
+<line x1="162" y1="318" x2="303" y2="318" stroke="currentColor" stroke-width="1"/>
+<rect x="171.0" y="258.0" width="24" height="60.0" fill="#3b7dd8"/>
+<text x="183.0" y="253.0" text-anchor="middle" font-size="12">+0,5</text>
+<text x="183.0" y="333.0" text-anchor="middle" font-size="11" fill-opacity="0.75">00</text>
+<rect x="204.0" y="258.0" width="24" height="60.0" fill="#3b7dd8"/>
+<text x="216.0" y="253.0" text-anchor="middle" font-size="12">+0,5</text>
+<text x="216.0" y="333.0" text-anchor="middle" font-size="11" fill-opacity="0.75">01</text>
+<rect x="237.0" y="258.0" width="24" height="60.0" fill="#3b7dd8"/>
+<text x="249.0" y="253.0" text-anchor="middle" font-size="12">+0,5</text>
+<text x="249.0" y="333.0" text-anchor="middle" font-size="11" fill-opacity="0.75">10</text>
+<rect x="270.0" y="258.0" width="24" height="60.0" fill="#3b7dd8"/>
+<text x="282.0" y="253.0" text-anchor="middle" font-size="12">+0,5</text>
+<text x="282.0" y="333.0" text-anchor="middle" font-size="11" fill-opacity="0.75">11</text>
+<line x1="327" y1="318" x2="468" y2="318" stroke="currentColor" stroke-width="1"/>
+<rect x="336.0" y="258.0" width="24" height="60.0" fill="#3b7dd8"/>
+<text x="348.0" y="253.0" text-anchor="middle" font-size="12">+0,5</text>
+<text x="348.0" y="333.0" text-anchor="middle" font-size="11" fill-opacity="0.75">00</text>
+<rect x="369.0" y="258.0" width="24" height="60.0" fill="#3b7dd8"/>
+<text x="381.0" y="253.0" text-anchor="middle" font-size="12">+0,5</text>
+<text x="381.0" y="333.0" text-anchor="middle" font-size="11" fill-opacity="0.75">01</text>
+<rect x="402.0" y="258.0" width="24" height="60.0" fill="#3b7dd8"/>
+<text x="414.0" y="253.0" text-anchor="middle" font-size="12">+0,5</text>
+<text x="414.0" y="333.0" text-anchor="middle" font-size="11" fill-opacity="0.75">10</text>
+<rect x="435.0" y="258.0" width="24" height="60.0" fill="#3b7dd8"/>
+<text x="447.0" y="253.0" text-anchor="middle" font-size="12">+0,5</text>
+<text x="447.0" y="333.0" text-anchor="middle" font-size="11" fill-opacity="0.75">11</text>
+<line x1="492" y1="318" x2="633" y2="318" stroke="currentColor" stroke-width="1"/>
+<rect x="501.0" y="236.0" width="24" height="82.0" fill="#8a5cc2" fill-opacity="1"/>
+<text x="513.0" y="231.0" text-anchor="middle" font-size="12">1</text>
+<text x="513.0" y="333.0" text-anchor="middle" font-size="11" fill-opacity="0.75">00</text>
+<text x="546.0" y="313.0" text-anchor="middle" font-size="12">0</text>
+<text x="546.0" y="333.0" text-anchor="middle" font-size="11" fill-opacity="0.75">01</text>
+<text x="579.0" y="313.0" text-anchor="middle" font-size="12">0</text>
+<text x="579.0" y="333.0" text-anchor="middle" font-size="11" fill-opacity="0.75">10</text>
+<text x="612.0" y="313.0" text-anchor="middle" font-size="12">0</text>
+<text x="612.0" y="333.0" text-anchor="middle" font-size="11" fill-opacity="0.75">11</text>
+<line x1="657" y1="318" x2="798" y2="318" stroke="currentColor" stroke-width="1"/>
+<rect x="666.0" y="297.5" width="24" height="20.5" fill="#ab8fd8" fill-opacity="1"/>
+<text x="678.0" y="292.5" text-anchor="middle" font-size="12">0,25</text>
+<text x="678.0" y="333.0" text-anchor="middle" font-size="11" fill-opacity="0.75">00</text>
+<rect x="699.0" y="297.5" width="24" height="20.5" fill="#ab8fd8" fill-opacity="1"/>
+<text x="711.0" y="292.5" text-anchor="middle" font-size="12">0,25</text>
+<text x="711.0" y="333.0" text-anchor="middle" font-size="11" fill-opacity="0.75">01</text>
+<rect x="732.0" y="297.5" width="24" height="20.5" fill="#ab8fd8" fill-opacity="1"/>
+<text x="744.0" y="292.5" text-anchor="middle" font-size="12">0,25</text>
+<text x="744.0" y="333.0" text-anchor="middle" font-size="11" fill-opacity="0.75">10</text>
+<rect x="765.0" y="297.5" width="24" height="20.5" fill="#ab8fd8" fill-opacity="1"/>
+<text x="777.0" y="292.5" text-anchor="middle" font-size="12">0,25</text>
+<text x="777.0" y="333.0" text-anchor="middle" font-size="11" fill-opacity="0.75">11</text>
+<text x="14" y="314" font-size="13">al medir sale 00</text>
+<text x="14" y="418" font-weight="600">Mitad y mitad</text>
+<text x="14" y="436" font-size="13">cajones 0, 0, 1, 1</text>
+<line x1="162" y1="458" x2="303" y2="458" stroke="currentColor" stroke-width="1"/>
+<rect x="171.0" y="398.0" width="24" height="60.0" fill="#3b7dd8"/>
+<text x="183.0" y="393.0" text-anchor="middle" font-size="12">+0,5</text>
+<text x="183.0" y="473.0" text-anchor="middle" font-size="11" fill-opacity="0.75">00</text>
+<rect x="204.0" y="398.0" width="24" height="60.0" fill="#3b7dd8"/>
+<text x="216.0" y="393.0" text-anchor="middle" font-size="12">+0,5</text>
+<text x="216.0" y="473.0" text-anchor="middle" font-size="11" fill-opacity="0.75">01</text>
+<rect x="237.0" y="398.0" width="24" height="60.0" fill="#3b7dd8"/>
+<text x="249.0" y="393.0" text-anchor="middle" font-size="12">+0,5</text>
+<text x="249.0" y="473.0" text-anchor="middle" font-size="11" fill-opacity="0.75">10</text>
+<rect x="270.0" y="398.0" width="24" height="60.0" fill="#3b7dd8"/>
+<text x="282.0" y="393.0" text-anchor="middle" font-size="12">+0,5</text>
+<text x="282.0" y="473.0" text-anchor="middle" font-size="11" fill-opacity="0.75">11</text>
+<line x1="327" y1="458" x2="468" y2="458" stroke="currentColor" stroke-width="1"/>
+<rect x="336.0" y="398.0" width="24" height="60.0" fill="#3b7dd8"/>
+<text x="348.0" y="393.0" text-anchor="middle" font-size="12">+0,5</text>
+<text x="348.0" y="473.0" text-anchor="middle" font-size="11" fill-opacity="0.75">00</text>
+<rect x="369.0" y="398.0" width="24" height="60.0" fill="#3b7dd8"/>
+<text x="381.0" y="393.0" text-anchor="middle" font-size="12">+0,5</text>
+<text x="381.0" y="473.0" text-anchor="middle" font-size="11" fill-opacity="0.75">01</text>
+<rect x="402.0" y="458.0" width="24" height="60.0" fill="#e0a030"/>
+<text x="414.0" y="532.0" text-anchor="middle" font-size="12">−0,5</text>
+<text x="414.0" y="452.0" text-anchor="middle" font-size="11" fill-opacity="0.75">10</text>
+<rect x="435.0" y="458.0" width="24" height="60.0" fill="#e0a030"/>
+<text x="447.0" y="532.0" text-anchor="middle" font-size="12">−0,5</text>
+<text x="447.0" y="452.0" text-anchor="middle" font-size="11" fill-opacity="0.75">11</text>
+<line x1="492" y1="458" x2="633" y2="458" stroke="currentColor" stroke-width="1"/>
+<text x="513.0" y="453.0" text-anchor="middle" font-size="12">0</text>
+<text x="513.0" y="473.0" text-anchor="middle" font-size="11" fill-opacity="0.75">00</text>
+<text x="546.0" y="453.0" text-anchor="middle" font-size="12">0</text>
+<text x="546.0" y="473.0" text-anchor="middle" font-size="11" fill-opacity="0.75">01</text>
+<rect x="567.0" y="376.0" width="24" height="82.0" fill="#8a5cc2" fill-opacity="1"/>
+<text x="579.0" y="371.0" text-anchor="middle" font-size="12">1</text>
+<text x="579.0" y="473.0" text-anchor="middle" font-size="11" fill-opacity="0.75">10</text>
+<text x="612.0" y="453.0" text-anchor="middle" font-size="12">0</text>
+<text x="612.0" y="473.0" text-anchor="middle" font-size="11" fill-opacity="0.75">11</text>
+<line x1="657" y1="458" x2="798" y2="458" stroke="currentColor" stroke-width="1"/>
+<rect x="666.0" y="437.5" width="24" height="20.5" fill="#ab8fd8" fill-opacity="1"/>
+<text x="678.0" y="432.5" text-anchor="middle" font-size="12">0,25</text>
+<text x="678.0" y="473.0" text-anchor="middle" font-size="11" fill-opacity="0.75">00</text>
+<rect x="699.0" y="437.5" width="24" height="20.5" fill="#ab8fd8" fill-opacity="1"/>
+<text x="711.0" y="432.5" text-anchor="middle" font-size="12">0,25</text>
+<text x="711.0" y="473.0" text-anchor="middle" font-size="11" fill-opacity="0.75">01</text>
+<rect x="732.0" y="437.5" width="24" height="20.5" fill="#ab8fd8" fill-opacity="1"/>
+<text x="744.0" y="432.5" text-anchor="middle" font-size="12">0,25</text>
+<text x="744.0" y="473.0" text-anchor="middle" font-size="11" fill-opacity="0.75">10</text>
+<rect x="765.0" y="437.5" width="24" height="20.5" fill="#ab8fd8" fill-opacity="1"/>
+<text x="777.0" y="432.5" text-anchor="middle" font-size="12">0,25</text>
+<text x="777.0" y="473.0" text-anchor="middle" font-size="11" fill-opacity="0.75">11</text>
+<text x="14" y="454" font-size="13">al medir sale 10</text>
+<text x="410.0" y="563" text-anchor="middle" font-size="12" fill-opacity="0.8">00, 01, 10 y 11 son los cuatro cajones. Si sale 00, todos son iguales; si sale otra cosa, son mitad y mitad.</text>
+</g><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxNmNiNzhjOS02MmQ3LTRmZTYtYjg3Zi1mNzA1ZGRhZGUzZDEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaHtipVAXBVSa2qf3lRI+GUIAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDphODBkN2M3Mi00MWNhLTQ3OTgtODhhYy00Yjk2Njk2OWQ5YzNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoSkJof9JjnZvdTzp/czQZewAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggxqMutSFCoOWfAEmKTBPkRfGuT6MTpzEMZqriTn2x766kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaCUtSu4wkC0rSSg6WRKy+0kAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIDboQPxHSDmMGwjZAuS54ddxBpse88LBANPqCGtnYG+RZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTPQZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjE2Y2I3OGM5LTYyZDctNGZlNi1iODdmLWY3MDVkZGFkZTNkMS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjhlNTU0YTY1LWNiNjgtNGU0Mi05NjUyLTAyOWQ2ZmM4ODZmNXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDGoy61IUKg5Z8ASYpME+RF8a5PoxOnMQxmquJOfbHvrqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggNH9i4LO4DM+4GaxEAR7DmnhNmdi5PMJcPI99Yxga1hGiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgghNcoTjZ+507xIYBR+MZc0cXdMXLnRZ1rystTVp0ncFV0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQK/l9Zd4eTQDgQEGh6AKYjhMZ10MGV4MHwBaylx8NpmVDKXWkhEWcgZ+wJMxLhVIRkUeuMMQARp5YXfrST/2KV0=</c2pa:manifest></metadata></svg>
