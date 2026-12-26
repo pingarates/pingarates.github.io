@@ -2,10 +2,11 @@
 titulo: Acerca de Les Pingarates
 resumen: Qué es este blog, cómo trabaja y de dónde salen sus contenidos.
 ---
-Una *pingarata*, en asturiano, es una gota (de *pingar*, gotear). La mecánica cuántica describe un mundo hecho de gotas: porciones diminutas que nadie ve de una en una, pero de las que sale todo lo demás, desde la química de nuestro cuerpo hasta el chip del móvil. **Les Pingarates** son gotas de conocimiento que, juntas, forman la mecánica cuántica. El blog cuenta qué dice esa teoría, cómo se descubrió, qué tecnologías ha hecho posibles y qué preguntas deja abiertas sobre la realidad, con rigor, con fuentes y sin esoterismo.
+Una *pingarata*, en asturiano, es una gota (de *pingar*, gotear). La mecánica cuántica describe un mundo hecho de gotas: porciones diminutas que nadie ve de una en una, pero de las que sale todo lo demás, desde la química de nuestro cuerpo hasta el chip del móvil. **Les Pingarates** son gotas de conocimiento que, juntas, forman la mecánica cuántica. En el centro están las preguntas que se ha hecho siempre todo el mundo: qué es real, si somos libres, quién soy yo, qué es el tiempo. La mecánica cuántica las ha vuelto a abrir, y el blog cuenta qué se sabe y qué no, con rigor, con fuentes y sin esoterismo.
 
 ## Qué encontrarás aquí
 
+- **Las grandes preguntas**: una respuesta corta a cada una, lo que dice cada interpretación y un camino de lectura.
 - **Artículos**: explicaciones de fondo, con ejemplos de la vida diaria.
 - **Noticias**: resultados científicos recientes, siempre con el enlace al trabajo original y con lo que no demuestran.
 - **El libro**: lo que dice la mecánica cuántica, sus interpretaciones y las preguntas filosóficas que abre, capítulo a capítulo.

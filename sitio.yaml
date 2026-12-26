@@ -1,29 +1,30 @@
 # Configuración general de Les Pingarates (blog del proyecto Muchos Mundos)
 titulo: "Les Pingarates"
 # Título de la pestaña y de Google para la portada (con las palabras que la gente busca).
-titulo_portada: "Les Pingarates · La mecánica cuántica, sus desarrollos y lo que dice de la realidad"
+titulo_portada: "Les Pingarates · Las grandes preguntas que abre la mecánica cuántica"
+intro_portada: "Qué es real, si somos libres, quién soy yo, qué es el tiempo. Son las preguntas de siempre, y la mecánica cuántica las ha vuelto a abrir. Aquí se responden con lo que se sabe, con lo que defiende cada interpretación y diciendo lo que todavía no sabe nadie."
 lema: "¿Y si la realidad no es lo que parece?"
 origen: "Fechu n'Asturies"
-descripcion: "Divulgación rigurosa sobre la mecánica cuántica: qué dice, cómo se descubrió, qué tecnologías ha hecho posibles y qué preguntas deja abiertas sobre la realidad."
+descripcion: "Las grandes preguntas sobre la realidad, el azar, la mente o el tiempo, vistas desde la mecánica cuántica: qué se sabe, qué dice cada interpretación y qué sigue abierto."
 url: "https://pingarates.github.io"   # cambiar si se compra dominio propio   # PROVISIONAL: cambiar por el dominio definitivo
 autor: "Les Pingarates"
 licencia: "CC BY 4.0"
 menu:
   - {nombre: Inicio, url: /}
-  - {nombre: Artículos, url: /articulos/}
-  - {nombre: Noticias, url: /noticias/}
-  - {nombre: El libro, url: /libro/}
   - {nombre: Filosofía, url: /filosofia/}
+  - {nombre: Artículos, url: /articulos/}
+  - {nombre: El libro, url: /libro/}
   - {nombre: Conceptos, url: /conceptos/}
   - {nombre: Preguntas abiertas, url: /preguntas/}
+  - {nombre: Noticias, url: /noticias/}
   - {nombre: La base, url: /investigacion/}
   - {nombre: Acerca de, url: /acerca/}
 # «Empieza aquí» en la barra lateral
 empieza_aqui:
   - {texto: "Qué son Les Pingarates", url: /articulos/que-son-les-pingarates/}
+  - {texto: "Las grandes preguntas", url: /filosofia/}
   - {texto: "¿Qué es la interpretación de muchos mundos?", url: /articulos/que-es-muchos-mundos/}
   - {texto: "El problema de la medida", url: /libro/partida/}
-  - {texto: "Las preguntas abiertas", url: /preguntas/}
   - {texto: "El libro, capítulo a capítulo", url: /libro/}
 texto_base: "El libro por capítulos, conceptos, preguntas abiertas con sus posturas, autores y fuentes, enlazados entre sí."
 intro_noticias: "Resultados recientes sobre la mecánica cuántica, elegidos por lo que aportan. Cada noticia enlaza el trabajo original, dice si lo han revisado otros científicos y explica también lo que no demuestra. La fecha es la del trabajo."
@@ -35,11 +36,11 @@ goatcounter: ""
 verificacion_google: ""
 verificacion_bing: ""
 # Preguntas abiertas que salen en la portada (por número)
-preguntas_portada: [2, 4, 29, 30]
+preguntas_portada: [29, 43, 52, 53]
 # Sección «Filosofía»: los capítulos de una parte del libro y conceptos sueltos del resto, por grupos
 filosofia:
   parte: preguntas
-  intro: "La mecánica cuántica obliga a volver sobre preguntas muy viejas: qué es real, si hay hechos que nadie observa, si somos libres, qué es una mente. Aquí están reunidas, con lo que dice la física y lo que responde cada interpretación."
+  intro: "La mecánica cuántica obliga a volver sobre preguntas muy viejas: qué es real, si hay hechos que nadie observa, si somos libres, qué es una mente. Elige la que más te intrigue: cada una tiene una respuesta corta, lo que dice cada interpretación y un camino para llegar al fondo."
   mas:
     - titulo: "Qué hay en el mundo"
       intro: "Lo que cada teoría dice que existe, y si es demasiado."

@@ -446,26 +446,12 @@ def main():
     shutil.copytree(RAIZ / "estatico", SALIDA)
 
     # Portada
-    # Destacado: el artículo más reciente (la presentación no, que está en «Empieza aquí»); a igual fecha, el fijado.
-    candidatos = [a for a in articulos if a["slug"] != "bienvenida"] or articulos
-    destacado = next((a for a in candidatos if a.get("destacado")), None) or (
-        max(candidatos, key=lambda a: (a["fecha"], bool(a.get("fijado")))) if candidatos else None)
+    # Las grandes preguntas van primero (Jose, 26-12): son el centro de la página. Después, artículos, libro, debates y noticias.
     partes = []
-    if destacado:
-        figura = (LOGO.replace('width="40" height="40"', 'width="140" height="140"') + f'<span class="hecho-en">{esc(CFG.get("origen", ""))}</span>' if destacado.get("imagen") == "/logo.svg" else
-                  f'<img src="{esc(destacado["imagen"])}" alt="">' if destacado.get("imagen") else
-                  f'<svg width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="{destacado["icono"]}"/></svg>')
-        partes.append(f"""<a class="destacado" href="{destacado['url']}">
-<div class="destacado-imagen {destacado['color']}">{figura}</div>
-<div class="destacado-texto"><div class="sobretitulo"><span class="marca-destacado">Destacado</span>{(' · ' + esc(destacado.get('categoria'))) if destacado.get('categoria') else ''}</div>
-<h1 class="titulo-destacado">{esc(destacado['titulo'])}</h1><p>{esc(destacado['resumen'])}</p>
-<div class="meta">Por {esc(CFG['autor'])} · {fecha_corta(destacado['fecha'])} · {destacado['minutos']} min de lectura</div></div></a>""")
-    if noticias:
-        partes.append('<section aria-labelledby="h-noticias">'
-                      + cabecera_seccion("Últimas noticias", "/noticias/", "Todas las noticias →").replace('class="titulo-seccion"', 'class="titulo-seccion" id="h-noticias"')
-                      + '<div class="lista-noticias">' + "".join(fila_noticia(n) for n in noticias[:6]) + "</div></section>")
-    resto = [a for a in articulos if a is not destacado]
-    resto = ([a for a in resto if a.get("fijado")] + [a for a in resto if not a.get("fijado")])[:6]  # fijados siempre primero
+    if base.ok and base.d.get("grandes"):
+        partes.append(f'''<section class="portada-preguntas"><h1>{esc(CFG["lema"])}</h1><p class="grande-intro">{esc(CFG["intro_portada"])}</p>'''
+                      + base.grandes() + "</section>")
+    resto = ([a for a in articulos if a.get("fijado")] + [a for a in articulos if not a.get("fijado")])[:6]  # fijados siempre primero
     if resto:
         partes.append("<section>" + cabecera_seccion("Artículos recientes", "/articulos/")
                       + '<div class="tarjetas">' + "".join(tarjeta(a) for a in resto) + "</div></section>")
@@ -474,11 +460,14 @@ def main():
     if predicciones:
         partes.append('<section class="seccion-pred">' + cabecera_seccion("Predicciones en seguimiento", "/predicciones/", "Ver todas →")
                       + panel_predicciones(base, predicciones, sin_cumplidas=True) + "</section>")
-        partes.insert((1 if destacado else 0) + bool(noticias), partes.pop())  # debajo de las noticias
     if base.ok:  # el libro y las preguntas abiertas, para quien llega por primera vez
         partes.append('<section>' + cabecera_seccion("El libro", "/libro/", "Ver el índice →") + base.resumen_libro() + "</section>")
         partes.append('<section>' + cabecera_seccion("Preguntas abiertas", "/preguntas/", "Ver las " + str(len(base.d["preguntas"])) + " →")
                       + base.resumen_preguntas(CFG.get("preguntas_portada") or []) + "</section>")
+    if noticias:
+        partes.append('<section aria-labelledby="h-noticias">'
+                      + cabecera_seccion("Últimas noticias", "/noticias/", "Todas las noticias →").replace('class="titulo-seccion"', 'class="titulo-seccion" id="h-noticias"')
+                      + '<div class="lista-noticias">' + "".join(fila_noticia(n) for n in noticias[:4]) + "</div></section>")
     escribir("index.html", pagina(None, "".join(partes), "/", lateral=lat))
 
     # Entradas individuales

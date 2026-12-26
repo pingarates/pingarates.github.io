@@ -1,7 +1,7 @@
 ---
 titulo: "Qué son Les Pingarates"
 fecha: 2026-12-21
-resumen: "Un blog sobre la mecánica cuántica: qué dice, cómo se descubrió, qué tecnologías ha hecho posibles y qué preguntas deja abiertas sobre la realidad."
+resumen: "Un blog sobre las grandes preguntas que abre la mecánica cuántica: qué es real, si somos libres, quién soy yo, qué es el tiempo."
 categoria: Presentación
 etiquetas: [presentación]
 icono: libro
@@ -15,9 +15,9 @@ Es la teoría física más precisa que tenemos y, sin embargo, cien años despu�
 
 ## Qué vas a encontrar
 
+- **[Las grandes preguntas](/filosofia/)**, que son el centro del blog: qué es real, si somos libres, quién soy yo, si hay otros mundos. Cada una tiene una respuesta corta y un camino para llegar al fondo.
 - **Lo que dice la teoría**: superposición, medida, entrelazamiento, decoherencia. Lo que acepta cualquier físico, sea cual sea su interpretación.
 - **Las interpretaciones**: de Copenhague a los muchos mundos de Everett, pasando por Bohm y los modelos de colapso, cada una con sus argumentos y sus objeciones.
-- **Las preguntas de fondo**: el observador, qué es real, la identidad personal, la simulación.
 - **[El libro](/libro/)**, **[los conceptos](/conceptos/)** y **[las preguntas abiertas](/preguntas/)**, enlazados entre sí.
 
 ## Cómo trabajamos
@@ -26,4 +26,4 @@ El enfoque es estrictamente científico: nada de fuentes esotéricas. Cada afirm
 
 Para que se entienda sin ser especialista, muchos textos usan el mismo ejemplo: **la moneda cuántica de Ana**, que sale roja con un peso de 0,64 y verde con un peso de 0,36.
 
-Si es tu primera vez, empieza por el [primer capítulo del libro](#g-partida).
+Si es tu primera vez, empieza por la [pregunta que más te intrigue](/filosofia/). Si prefieres ir desde cero, por el [primer capítulo del libro](#g-partida).

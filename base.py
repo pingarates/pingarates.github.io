@@ -239,6 +239,12 @@ class Base:
                       f'<div class="caps">{caps}</div></div>')
         return f'<div class="partes-libro">{html_}</div>'
 
+    def grandes(self, nivel="h2"):
+        """Tarjetas de las grandes preguntas (conocimiento/libro/grandes-preguntas.yaml)."""
+        return '<div class="grandes">' + "".join(
+            f'<a class="gran-pregunta" href="/filosofia/{g["id"]}/"><{nivel}>{esc(g["pregunta"])}</{nivel}><span>{esc(g["gancho"])}</span></a>'
+            for g in self.d.get("grandes") or []) + "</div>"
+
     def resumen_preguntas(self, numeros):
         ps = ([p for n in numeros for p in self.d["preguntas"] if self.E[p["id"]]["n"] == n]
               or sorted(self.d["preguntas"], key=lambda p: -len(p["posiciones"])))[:4]
@@ -461,8 +467,28 @@ class Base:
             cuerpo += (cabecera_seccion("Preguntas abiertas de filosofía", "/preguntas/", "Ver todas →") + '<div class="lista-noticias">'
                        + "".join(fila(p["id"], f"P{self.E[p['id']]['n']}", self.E[p["id"]]["pregunta"],
                                       f"{len(p['posiciones'])} posturas" if len(p["posiciones"]) != 1 else "1 postura") for p in abiertas) + "</div>")
-            escribir("filosofia/index.html", pagina("Filosofía", cabecera_seccion("Filosofía", nivel="h1")
+            grandes = self.d.get("grandes") or []
+            if grandes:
+                cuerpo = self.grandes() + '<h2 class="titulo-parte">Para profundizar, tema a tema</h2>' + cuerpo
+            escribir("filosofia/index.html", pagina("Filosofía: las grandes preguntas", cabecera_seccion("Las grandes preguntas", nivel="h1")
                      + f'<p class="intro grande-intro">{esc(FILOSOFIA["intro"])}</p>' + cuerpo, "/filosofia/", FILOSOFIA["intro"], lateral=lat))
+            for k, g in enumerate(grandes):
+                otra = grandes[(k + 1) % len(grandes)]
+                filas = "".join(f"<tr><td><strong>{esc(i)}</strong></td><td>{esc(t)}</td></tr>" for i, t in g["segun"])
+                pasos = "".join(f'<li><a href="{self.url(c)}"><strong>{esc(self.E[c].get("titulo") or self.nombre(c))}</strong></a>'
+                                f'<span>{esc(self.E[c].get("resumen", ""))}</span></li>' for c in g["leer"] if c in self.E)
+                debates = "".join(fila(self.preg_n[n], f"P{n}", self.E[self.preg_n[n]]["pregunta"]) for n in g["preguntas"] if n in self.preg_n)
+                cuerpo_g = (f'<article class="entrada"><nav class="miga" aria-label="Ruta"><a href="/filosofia/">Las grandes preguntas</a></nav>'
+                            f'<h1 class="titulo-entrada">{esc(g["pregunta"])}</h1><p class="entradilla">{esc(g["gancho"])}</p>'
+                            + (f'<p class="aviso-apoyo">{esc(g["aviso"])}</p>' if g.get("aviso") else "")
+                            + '<div class="prosa"><h2>La respuesta corta</h2>' + "".join(f"<p>{esc(t)}</p>" for t in g["respuesta"])
+                            + '<h2>Qué dice cada interpretación</h2><div class="tabla"><table><thead><tr><th>Interpretación</th><th>Su respuesta</th></tr></thead>'
+                            + f'<tbody>{filas}</tbody></table></div></div>'
+                            + f'<h2 class="titulo-seccion">Para entenderlo a fondo</h2><p class="intro">En este orden, con las fuentes de cada cosa.</p><ol class="pasos-lectura">{pasos}</ol>'
+                            + f'<h2 class="titulo-seccion">Lo que sigue sin resolverse</h2><div class="lista-noticias">{debates}</div>'
+                            + f'<p class="siguiente-gran">Otra pregunta: <a href="/filosofia/{otra["id"]}/">{esc(otra["pregunta"])}</a></p></article>')
+                escribir(f'filosofia/{g["id"]}/index.html', pagina(g["pregunta"], cuerpo_g, "/filosofia/", g["respuesta"][0], lateral=lat))
+                indice.append({"t": g["pregunta"], "u": f'/filosofia/{g["id"]}/', "r": g["gancho"], "f": "Gran pregunta", "e": ["filosofía"], "x": " ".join(g["respuesta"])})
             indice.append({"t": "Filosofía", "u": "/filosofia/", "r": FILOSOFIA["intro"], "f": "Sección", "e": ["filosofía"], "x": ""})
 
         # ---- Portada de la investigación

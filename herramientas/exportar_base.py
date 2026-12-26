@@ -80,6 +80,7 @@ datos = {
     "preguntas": preguntas,
     "recorridos": [leer_yaml(f) for f in sorted((raiz / "libro/recorridos").glob("*.yaml"))],
     "cambios": reg["cambios"],
+    "grandes": leer_yaml(raiz / "libro/grandes-preguntas.yaml") if (raiz / "libro/grandes-preguntas.yaml").exists() else [],
     "figuras": figuras,
 }
 if (raiz / "libro/autores-visor.yaml").exists():

@@ -269,3 +269,15 @@ section+section{margin-top:28px}
 /* Noticias: de dónde sale cada una */
 .noticia-origen{display:block;margin-top:3px;font-size:13px;color:var(--tenue)}
 .origen-noticia{margin:14px 0 0;padding:10px 14px;border-left:3px solid var(--oro);background:var(--suave);border-radius:0 10px 10px 0;font-size:14.5px;color:var(--tinta2)}
+
+/* Las grandes preguntas: portada y /filosofia/ */
+.portada-preguntas h1{font-size:clamp(30px,4.4vw,46px);margin:6px 0 10px}.portada-preguntas .grande-intro{max-width:68ch;margin:0 0 22px;color:var(--tinta2)}
+.grandes{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin-bottom:28px}
+.gran-pregunta{display:flex;flex-direction:column;gap:8px;padding:18px 20px;border:1px solid var(--linea);border-top:3px solid var(--azul);border-radius:12px;background:var(--tarjeta)}
+.gran-pregunta:nth-child(4n+1){border-top-color:var(--oro)}.gran-pregunta:hover{border-color:var(--azul)}
+.gran-pregunta h2{font-size:20px;margin:0}.gran-pregunta span{font-size:14.5px;color:var(--tenue)}
+.titulo-parte{font-size:28px;margin:34px 0 6px}
+.pasos-lectura{display:flex;flex-direction:column;gap:14px;padding-left:24px;margin:10px 0 30px}.pasos-lectura strong{color:var(--azul)}.pasos-lectura span{display:block;font-size:15px;color:var(--tenue)}
+.aviso-apoyo{border-left:4px solid var(--oro);background:var(--oro-suave);padding:14px 18px;border-radius:0 10px 10px 0}
+.siguiente-gran{margin-top:26px;font-size:18px}.siguiente-gran a{color:var(--azul);text-decoration:underline}
+.entrada>.titulo-seccion{margin-top:34px;margin-bottom:10px}
