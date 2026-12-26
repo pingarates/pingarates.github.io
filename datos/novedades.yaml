@@ -1,11 +1,12 @@
 # Novedades de la página que no son artículos: secciones nuevas y cambios en la base.
 # Salen arriba a la derecha (barra lateral) y en /novedades/. Tipos: Sección, Base.
+- {fecha: 2026-12-26, tipo: Base, texto: "Capítulo nuevo: ¿es real una mesa? ¿Y son dos electrones dos cosas distintas?", enlace: /libro/que-son-las-cosas/}
 - {fecha: 2026-12-26, tipo: Sección, texto: "Filosofía: las preguntas de fondo que abre la mecánica cuántica, reunidas", enlace: /filosofia/}
 - {fecha: 2026-12-26, tipo: Base, texto: "Capítulo nuevo: ¿es real la función de onda? Y si dos teorías aciertan lo mismo, ¿cuál creer?", enlace: /libro/teoria-realidad/}
-- {fecha: 2026-12-26, tipo: Base, texto: "El libro crece a 23 capítulos, con una parte nueva sobre el universo: Higgs, materia oscura, agujeros negros y el tiempo", enlace: /libro/}
+- {fecha: 2026-12-26, tipo: Base, texto: "El libro crece a 24 capítulos, con una parte nueva sobre el universo: Higgs, materia oscura, agujeros negros y el tiempo", enlace: /libro/}
 - {fecha: 2026-12-26, tipo: Base, texto: "Más interpretaciones explicadas: Copenhague, QBism, la relacional, la de Barandes y Bohm por dentro", enlace: /libro/panorama/}
 - {fecha: 2026-12-26, tipo: Base, texto: "¿Somos libres? ¿Hace falta una mente? Dos capítulos nuevos de preguntas filosóficas", enlace: /libro/libertad/}
-- {fecha: 2026-12-26, tipo: Base, texto: "Ya son 91 conceptos y 53 preguntas abiertas", enlace: /conceptos/}
+- {fecha: 2026-12-26, tipo: Base, texto: "Ya son 93 conceptos y 55 preguntas abiertas", enlace: /conceptos/}
 - {fecha: 2026-12-21, tipo: Sección, texto: "Noticias: resultados científicos recientes, con el trabajo original y lo que no demuestran", enlace: /noticias/}
 - {fecha: 2026-12-21, tipo: Sección, texto: "Abre Les Pingarates, el blog sobre la mecánica cuántica y lo que dice de la realidad", enlace: /articulos/que-son-les-pingarates/}
 - {fecha: 2026-12-21, tipo: Base, texto: "El libro ya se puede leer entero: 17 capítulos en tres partes", enlace: /libro/}
