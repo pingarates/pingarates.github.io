@@ -13,6 +13,7 @@ menu:
   - {nombre: Artículos, url: /articulos/}
   - {nombre: Noticias, url: /noticias/}
   - {nombre: El libro, url: /libro/}
+  - {nombre: Filosofía, url: /filosofia/}
   - {nombre: Conceptos, url: /conceptos/}
   - {nombre: Preguntas abiertas, url: /preguntas/}
   - {nombre: La base, url: /investigacion/}
@@ -35,3 +36,20 @@ verificacion_google: ""
 verificacion_bing: ""
 # Preguntas abiertas que salen en la portada (por número)
 preguntas_portada: [2, 4, 29, 30]
+# Sección «Filosofía»: los capítulos de una parte del libro y conceptos sueltos del resto, por grupos
+filosofia:
+  parte: preguntas
+  intro: "La mecánica cuántica obliga a volver sobre preguntas muy viejas: qué es real, si hay hechos que nadie observa, si somos libres, qué es una mente. Aquí están reunidas, con lo que dice la física y lo que responde cada interpretación."
+  mas:
+    - titulo: "Qué hay en el mundo"
+      intro: "Lo que cada teoría dice que existe, y si es demasiado."
+      conceptos: [ontologia, objeto-macro, mundo, ockham]
+    - titulo: "Quién soy yo"
+      intro: "Si el mundo se divide, qué pasa conmigo y qué debo esperar."
+      conceptos: [identidad, problema-prob, medida-cuidado]
+    - titulo: "Qué puede decir la ciencia"
+      intro: "Quienes piensan que la teoría no describe el mundo, sino lo que podemos decir de él."
+      conceptos: [copenhague, qbism, relacional, consenso]
+    - titulo: "El tiempo"
+      intro: "Por qué tiene dirección y si está en el fondo de las cosas."
+      conceptos: [tiempo]

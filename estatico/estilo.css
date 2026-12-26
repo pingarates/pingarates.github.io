@@ -156,6 +156,7 @@ sup.cit{font-size:.7em;line-height:0}sup.cit a{color:var(--azul);text-decoration
 .nota-rel{display:block;font-size:14px;color:var(--tenue)}
 .columnas{columns:2 260px;padding-left:20px}
 .conceptos-cap{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.conceptos-cap.amplias{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
 .tarjeta-concepto{display:flex;flex-direction:column;gap:6px;padding:14px 16px;border:1px solid var(--linea);border-radius:12px;background:var(--tarjeta)}
 .tarjeta-concepto strong{color:var(--azul)}.tarjeta-concepto span{font-size:14px;color:var(--tenue);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .pasos{display:flex;justify-content:space-between;gap:12px;margin-top:40px;font-weight:600}.pasos a{color:var(--azul)}

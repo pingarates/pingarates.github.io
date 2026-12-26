@@ -34,6 +34,7 @@ RELACION = {"tiene-miembro": "Miembros", "miembro-de": "Miembro de", "depende-de
             "alternativa-a": "Alternativa a"}
 INTRO_BASE = "Todo lo que sabemos, ordenado y enlazado, con sus fuentes."
 INTRO_CONCEPTOS = "ideas clave, cada una con su explicación y sus fuentes."  # lo cambia construir.py con sitio.yaml
+FILOSOFIA = None  # sección /filosofia/: la pone construir.py con sitio.yaml
 INTERNO = [re.compile(r"\s*Web que sigue Jose\.")]  # notas de trabajo que no se publican
 
 
@@ -444,6 +445,25 @@ class Base:
             ficha(dict(x, titulo=x.get("corto"), texto="", resumen=None), extra)
         lista("fuentes", "Fuentes", "Las obras principales en las que se apoya todo lo que se publica aquí.",
               [fila(x["id"], x["n"], x.get("corto", "")) for x in fue])
+
+        # ---- Filosofía: la parte filosófica del libro, más lo que hay repartido por el resto (sitio.yaml, «filosofia»)
+        if FILOSOFIA:
+            def tarjetas(ids):
+                return '<div class="conceptos-cap amplias">' + "".join(
+                    f'<a class="tarjeta-concepto" href="{self.url(c)}"><strong>{esc(self.E[c].get("titulo") or self.nombre(c))}</strong>'
+                    f'<span>{esc(self.E[c].get("resumen", ""))}</span></a>' for c in ids if c in self.E) + "</div>"
+            propias = [et for et in con_texto if et.get("parte") == FILOSOFIA["parte"]]
+            cuerpo = "".join(f'<section><h2 class="titulo-seccion"><a href="/libro/{et["id"]}/">{esc(et["titulo"])}</a></h2>'
+                             f'<p class="intro">{esc(et.get("descripcion", ""))}</p>{tarjetas(et["conceptos"])}</section>' for et in propias)
+            cuerpo += "".join(f'<section><h2 class="titulo-seccion">{esc(g["titulo"])}</h2><p class="intro">{esc(g["intro"])}</p>'
+                              f'{tarjetas(g["conceptos"])}</section>' for g in FILOSOFIA.get("mas") or [])
+            abiertas = [p for p in self.d["preguntas"] if self.E[p["id"]]["tema"] == "filosofia"]
+            cuerpo += (cabecera_seccion("Preguntas abiertas de filosofía", "/preguntas/", "Ver todas →") + '<div class="lista-noticias">'
+                       + "".join(fila(p["id"], f"P{self.E[p['id']]['n']}", self.E[p["id"]]["pregunta"],
+                                      f"{len(p['posiciones'])} posturas" if len(p["posiciones"]) != 1 else "1 postura") for p in abiertas) + "</div>")
+            escribir("filosofia/index.html", pagina("Filosofía", cabecera_seccion("Filosofía", nivel="h1")
+                     + f'<p class="intro grande-intro">{esc(FILOSOFIA["intro"])}</p>' + cuerpo, "/filosofia/", FILOSOFIA["intro"], lateral=lat))
+            indice.append({"t": "Filosofía", "u": "/filosofia/", "r": FILOSOFIA["intro"], "f": "Sección", "e": ["filosofía"], "x": ""})
 
         # ---- Portada de la investigación
         secciones = [("libro", "El libro", f"{len(con_texto)} capítulos para entenderlo todo desde cero"),

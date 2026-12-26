@@ -53,6 +53,10 @@ Las fórmulas de la base (`$…$` y `$$…$$`) se protegen antes de convertir el
 
 Además del destacado y los artículos, la portada muestra las partes del libro con sus capítulos y unas preguntas abiertas (`preguntas_portada` en `sitio.yaml`). «Empieza aquí», el texto de la caja de la base y las introducciones también se cambian en `sitio.yaml`.
 
+## Filosofía
+
+`/filosofia/` reúne los capítulos de la parte filosófica del libro (salen solos al importar la base) y los conceptos sueltos que se indiquen en `filosofia` de `sitio.yaml`, más las preguntas abiertas de ese tema.
+
 ## Ver el sitio en tu ordenador
 
 ```

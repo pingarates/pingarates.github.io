@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 430" role="img" aria-labelledby="oe-t oe-d" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="14">
+<title id="oe-t">Función de onda real o información</title>
+<desc id="oe-d">Esquema sin escala. Arriba, dos curvas separadas, una azul y otra naranja: cada preparación da estados reales propios. Abajo, las dos curvas se solapan en una zona común.</desc>
+<g fill="currentColor">
+<text x="40" y="30" font-weight="600" font-size="16">Real: sin zona común</text>
+<path d="M110 160C191.0 160 191.0 65 245.0 65C299.0 65 299.0 160 380 160Z" fill="#2b7bb9" fill-opacity=".28" stroke="#2b7bb9" stroke-width="2.5"/><path d="M450 160C531.0 160 531.0 65 585.0 65C639.0 65 639.0 160 720 160Z" fill="#d9822b" fill-opacity=".28" stroke="#d9822b" stroke-width="2.5"/>
+<line x1="60" y1="160" x2="790" y2="160" stroke="currentColor" stroke-width="1.5"/>
+<text x="245" y="138" text-anchor="middle" fill="#2b7bb9" font-weight="600">verde</text>
+<text x="585" y="138" text-anchor="middle" fill="#d9822b" font-weight="600">mezcla</text>
+<text x="40" y="225" font-weight="600" font-size="16">Información: con zona común</text>
+<path d="M190 365C280.0 365 280.0 270 340.0 270C400.0 270 400.0 365 490 365Z" fill="#2b7bb9" fill-opacity=".28" stroke="#2b7bb9" stroke-width="2.5"/><path d="M350 365C440.0 365 440.0 270 500.0 270C560.0 270 560.0 365 650 365Z" fill="#d9822b" fill-opacity=".28" stroke="#d9822b" stroke-width="2.5"/>
+<line x1="60" y1="365" x2="790" y2="365" stroke="currentColor" stroke-width="1.5"/>
+<text x="318" y="343" text-anchor="middle" fill="#2b7bb9" font-weight="600">verde</text>
+<text x="522" y="343" text-anchor="middle" fill="#d9822b" font-weight="600">mezcla</text>
+<line x1="420" y1="255" x2="420" y2="336" stroke="currentColor" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="420" y="246" text-anchor="middle">podría venir de cualquiera de los dos aparatos</text>
+<text x="790" y="392" text-anchor="end" font-size="13">estados reales posibles de la moneda</text>
+</g>
+</svg>
