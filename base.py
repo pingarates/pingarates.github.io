@@ -145,17 +145,33 @@ class Base:
         items = []
         for k, (clase, valor, extra) in enumerate(refs, 1):
             if clase == "f":
-                txt = self.enlace(valor, self.E[valor].get("corto")) + (f", {esc(extra)}" if extra else "")
+                txt = self.cita_obra(valor, extra)
             else:
                 txt = esc(valor)
             items.append(f'<li id="ref-{k}">{txt}</li>')
         return '<section class="referencias"><h2>Referencias</h2><ol>' + "".join(items) + "</ol></section>"
 
+    def obra(self, ref):
+        """Referencia de un trabajo, con su enlace a arXiv o al DOI."""
+        t = re.sub(r"\*(.+?)\*", r"<em>\1</em>", esc(ref))
+        t = re.sub(r"arXiv:([a-z-]+/\d{7}|\d{4}\.\d{4,5})", r'<a href="https://arxiv.org/abs/\1">arXiv:\1</a>', t)
+        return re.sub(r"doi:(10\.[^\s,;)]+)", r'<a href="https://doi.org/\1">doi:\1</a>', t)
+
+    def cita_obra(self, fid, extra):
+        """Cita de una fuente. Si reúne varios trabajos, «L §3» se cambia por el trabajo L."""
+        textos = self.E[fid].get("textos") or {}
+        letra = r"(?<![\w§.])([A-Z]\w*)(?!\w)"
+        if extra and any(l in textos for l in re.findall(letra, extra)):
+            trozos = [t.strip() for t in re.split(r"\sy\s(?=[A-Z])", extra)]
+            return "; ".join(re.sub(letra, lambda m: self.obra(textos[m.group(1)]) + ("," if m.end() < len(t) else "")
+                                    if m.group(1) in textos else m.group(0), esc(t), count=1) for t in trozos)
+        return self.enlace(fid, self.E[fid].get("corto")) + (f", {esc(extra)}" if extra else "")
+
     def cita_fuente(self, cita):
         m = re.match(r"(\d\d)\b,?\s*(.*)", str(cita))
         if m and m.group(1) in self.por_n:
             fid = self.por_n[m.group(1)]
-            return self.enlace(fid, self.E[fid].get("corto")) + (f", {esc(m.group(2))}" if m.group(2) else "")
+            return self.cita_obra(fid, m.group(2))
         return esc(cita)
 
     # -------------------------------------------------------------- piezas de ficha
@@ -421,6 +437,8 @@ class Base:
             citan = [e["id"] for e in self.E.values() if any(f.get("f") == x["id"] for f in e.get("fuentes") or [])]
             extra = (f'<p class="meta">{esc(x.get("autor", ""))} · {esc(x.get("obra", ""))}</p>'
                      + (f'<p><a href="{esc(x["url"])}">Ver la fuente original ↗</a></p>' if x.get("url") else "")
+                     + ('<section><h2>Los trabajos</h2><ul>' + "".join(f"<li>{self.obra(r)}</li>" for r in x["textos"].values())
+                        + "</ul></section>" if x.get("textos") else "")
                      + (f'<section class="relaciones"><h2>Fichas que la citan ({len(citan)})</h2><ul class="columnas">'
                         + "".join(f"<li>{self.enlace(c)}</li>" for c in sorted(citan, key=lambda c: self.nombre(c).lower())) + "</ul></section>" if citan else ""))
             ficha(dict(x, titulo=x.get("corto"), texto="", resumen=None), extra)

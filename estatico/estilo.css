@@ -255,13 +255,13 @@ section+section{margin-top:28px}
 .novedades-lateral{border-top:3px solid var(--oro)}.novedades-mini{display:flex;flex-direction:column;gap:12px;margin-bottom:12px}.novedades-mini a{display:flex;flex-direction:column;gap:2px;font-size:15px;line-height:1.4;padding-left:12px;border-left:2px solid var(--azul)}.novedad-meta{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--azul)}
 
 /* Portada de Muchos Mundos: el libro y las preguntas abiertas */
-.partes-libro{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.partes-libro{display:grid;grid-template-columns:repeat(auto-fit,minmax(max(240px,40%),1fr));gap:16px}
 .parte-libro{padding:18px;border-radius:14px;border:1px solid var(--linea);background:var(--tarjeta);display:flex;flex-direction:column;gap:8px}
 .parte-num{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--azul)}
 .parte-libro h3{margin:0;font-size:20px}.parte-libro p{margin:0;font-size:14px;color:var(--tinta2)}
 .parte-libro .caps{display:flex;flex-direction:column;margin-top:4px;border-top:1px solid var(--linea)}
 .parte-libro .caps a{padding:7px 0;font-size:15px;border-bottom:1px solid var(--linea)}.parte-libro .caps a:last-child{border-bottom:0}
-.preguntas-portada{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.preguntas-portada{display:grid;grid-template-columns:repeat(auto-fit,minmax(max(260px,40%),1fr));gap:16px}
 .pregunta-portada{padding:18px;border-radius:14px;border:1px solid var(--linea);background:var(--suave);display:flex;flex-direction:column;gap:10px}
 .pregunta-portada p{margin:0;font-size:15px;line-height:1.5}.pregunta-n{font-weight:700;font-size:13px;color:var(--violeta)}
 .pregunta-portada .meta{font-size:13px;color:var(--tenue)}

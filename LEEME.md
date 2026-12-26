@@ -51,7 +51,7 @@ Las fórmulas de la base (`$…$` y `$$…$$`) se protegen antes de convertir el
 
 ## Portada
 
-Además del destacado y los artículos, la portada muestra las tres partes del libro con sus capítulos y unas preguntas abiertas (`preguntas_portada` en `sitio.yaml`). «Empieza aquí», el texto de la caja de la base y las introducciones también se cambian en `sitio.yaml`.
+Además del destacado y los artículos, la portada muestra las partes del libro con sus capítulos y unas preguntas abiertas (`preguntas_portada` en `sitio.yaml`). «Empieza aquí», el texto de la caja de la base y las introducciones también se cambian en `sitio.yaml`.
 
 ## Ver el sitio en tu ordenador
 

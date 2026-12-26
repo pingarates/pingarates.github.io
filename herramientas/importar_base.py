@@ -32,6 +32,8 @@ def main():
         for e in datos["entidades"].values():
             for c in CAMPOS_INTERNOS:
                 e.pop(c, None)
+            if e["tipo"] == "concepto":  # la nota de un concepto es de trabajo; se publica su resumen
+                e.pop("nota", None)
             if e["tipo"] in ("fuente", "tesis"):  # notas de lectura y de trabajo
                 e["texto"] = ""
         (blog / "datos").mkdir(exist_ok=True)

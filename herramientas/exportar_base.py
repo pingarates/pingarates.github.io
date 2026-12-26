@@ -16,7 +16,7 @@ Contenido de datos.json:
 """
 import json, pathlib, shutil, sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-from comun import cargar_base, leer_yaml, leer_md
+from comun import cargar_base, leer_yaml, leer_md, textos_de_fuente
 
 raiz = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "conocimiento")
 salida = pathlib.Path(sys.argv[2] if len(sys.argv) > 2 else "_exportado")
@@ -40,6 +40,8 @@ for eid, e in sorted(base.items()):
     d = dict(e["cab"])
     d["texto"] = e["cuerpo"]
     d["entrantes"] = entrantes.get(eid, [])
+    if d["tipo"] == "fuente":  # trabajos que reúne, por la letra con que se citan
+        d["textos"] = textos_de_fuente(e["cuerpo"])
     entidades[eid] = d
 
 orden = [c for et in guia["etapas"] for c in et["conceptos"]]

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 390" role="img" aria-labelledby="vv-t vv-d" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="14">
+<title id="vv-t">Dos valles para el campo de Higgs</title>
+<desc id="vv-d">Esquema sin escala. Una curva de energía con dos valles separados por una montaña. Una bola azul descansa en el valle de la izquierda, el estado actual. El valle de la derecha es más hondo. Una flecha discontinua atraviesa la montaña de un valle al otro: es el efecto túnel.</desc>
+<g fill="currentColor">
+<line x1="50" y1="345" x2="800" y2="345" stroke="currentColor" stroke-width="1.5"/>
+<line x1="50" y1="345" x2="50" y2="50" stroke="currentColor" stroke-width="1.5"/>
+<text x="50" y="38" text-anchor="middle" font-size="13">energía</text>
+<text x="800" y="368" text-anchor="end" font-size="13">valor del campo de Higgs</text>
+<path d="M70 70C96.7 120.7 123.3 222.0 150 222C210.0 222.0 270.0 95.0 330 95C433.3 95.0 536.7 310.0 640 310C683.3 310.0 726.7 150.0 770 70" fill="none" stroke="currentColor" stroke-width="3"/>
+<circle cx="150" cy="208" r="12" fill="#2b7bb9"/>
+<text x="150" y="262" text-anchor="middle" fill="#2b7bb9" font-weight="600">nuestro vacío</text>
+<text x="330" y="78" text-anchor="middle">barrera</text>
+<line x1="188" y1="208" x2="476" y2="208" stroke="#d9822b" stroke-width="2.5" stroke-dasharray="7 5"/>
+<path d="M476 201L490 208L476 215Z" fill="#d9822b"/>
+<text x="332" y="196" text-anchor="middle" fill="#d9822b" font-weight="600">efecto túnel</text>
+<text x="640" y="334" text-anchor="middle" font-weight="600">un valle más hondo</text>
+</g>
+</svg>
