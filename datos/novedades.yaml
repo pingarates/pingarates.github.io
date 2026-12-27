@@ -1,5 +1,6 @@
 # Novedades de la página que no son artículos: secciones nuevas y cambios en la base.
 # Salen arriba a la derecha (barra lateral) y en /novedades/. Tipos: Sección, Base.
+- {fecha: 2026-12-27, tipo: Base, texto: "Al día con lo último: nueve trabajos de 2026 sobre qué es real, los otros mundos y el amigo de Wigner", enlace: /conceptos/realidad-onda/}
 - {fecha: 2026-12-26, tipo: Sección, texto: "Doce grandes preguntas, en el centro de la página: qué es real, si somos libres, qué es el tiempo…", enlace: /filosofia/}
 - {fecha: 2026-12-26, tipo: Base, texto: "Capítulo nuevo: ¿es real una mesa? ¿Y son dos electrones dos cosas distintas?", enlace: /libro/que-son-las-cosas/}
 - {fecha: 2026-12-26, tipo: Base, texto: "Capítulo nuevo: ¿es real la función de onda? Y si dos teorías aciertan lo mismo, ¿cuál creer?", enlace: /libro/teoria-realidad/}
