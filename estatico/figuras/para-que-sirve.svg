@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 330" role="img" aria-labelledby="qs-t qs-d" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="14">
+<title id="qs-t">En qué problemas puede ayudar un ordenador cuántico</title>
+<desc id="qs-d">Tres columnas. Buenas razones: ver cómo cambia con el tiempo un sistema cuántico, como los electrones de un modelo de material, y descomponer números grandes. Discutido: la energía de reposo de moléculas difíciles, como el catalizador que fija el nitrógeno, y los superconductores de alta temperatura. Poco probable: buscar en una base de datos, diseñar fármacos solo con Grover, el tiempo y el clima, y los problemas con muchos datos.</desc>
+<g fill="currentColor">
+<rect x="14" y="14" width="260" height="302" rx="10" fill="#3a9b5c" fill-opacity="0.1" stroke="#3a9b5c" stroke-width="1.5"/>
+<rect x="14" y="14" width="260" height="36" rx="10" fill="#3a9b5c"/>
+<text x="144" y="38" text-anchor="middle" font-size="16" font-weight="600" fill="#ffffff">Buenas razones</text>
+<circle cx="32" cy="75" r="4" fill="#3a9b5c"/>
+<text x="46" y="80" text-anchor="start" font-size="14">Ver moverse lo cuántico:</text>
+<text x="46" y="99" text-anchor="start" font-size="14">electrones en un material,</text>
+<text x="46" y="118" text-anchor="start" font-size="14">después de un empujón</text>
+<circle cx="32" cy="148" r="4" fill="#3a9b5c"/>
+<text x="46" y="153" text-anchor="start" font-size="14">Descomponer números</text>
+<text x="46" y="172" text-anchor="start" font-size="14">grandes (Shor)</text>
+<rect x="290" y="14" width="260" height="302" rx="10" fill="#b8860b" fill-opacity="0.1" stroke="#b8860b" stroke-width="1.5"/>
+<rect x="290" y="14" width="260" height="36" rx="10" fill="#b8860b"/>
+<text x="420" y="38" text-anchor="middle" font-size="16" font-weight="600" fill="#ffffff">Discutido</text>
+<circle cx="308" cy="75" r="4" fill="#b8860b"/>
+<text x="322" y="80" text-anchor="start" font-size="14">La energía de reposo</text>
+<text x="322" y="99" text-anchor="start" font-size="14">de moléculas difíciles</text>
+<circle cx="308" cy="129" r="4" fill="#b8860b"/>
+<text x="322" y="134" text-anchor="start" font-size="14">El catalizador que</text>
+<text x="322" y="153" text-anchor="start" font-size="14">fija el nitrógeno</text>
+<circle cx="308" cy="183" r="4" fill="#b8860b"/>
+<text x="322" y="188" text-anchor="start" font-size="14">Los superconductores de</text>
+<text x="322" y="207" text-anchor="start" font-size="14">alta temperatura</text>
+<rect x="566" y="14" width="260" height="302" rx="10" fill="#cf4b3f" fill-opacity="0.1" stroke="#cf4b3f" stroke-width="1.5"/>
+<rect x="566" y="14" width="260" height="36" rx="10" fill="#cf4b3f"/>
+<text x="696" y="38" text-anchor="middle" font-size="16" font-weight="600" fill="#ffffff">Poco probable</text>
+<circle cx="584" cy="75" r="4" fill="#cf4b3f"/>
+<text x="598" y="80" text-anchor="start" font-size="14">Buscar en una base</text>
+<text x="598" y="99" text-anchor="start" font-size="14">de datos</text>
+<circle cx="584" cy="129" r="4" fill="#cf4b3f"/>
+<text x="598" y="134" text-anchor="start" font-size="14">Diseñar fármacos</text>
+<text x="598" y="153" text-anchor="start" font-size="14">solo con Grover</text>
+<circle cx="584" cy="183" r="4" fill="#cf4b3f"/>
+<text x="598" y="188" text-anchor="start" font-size="14">El tiempo y el clima</text>
+<circle cx="584" cy="218" r="4" fill="#cf4b3f"/>
+<text x="598" y="223" text-anchor="start" font-size="14">Todo lo que maneje</text>
+<text x="598" y="242" text-anchor="start" font-size="14">muchísimos datos</text>
+</g>
+</svg>

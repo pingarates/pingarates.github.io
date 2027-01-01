@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 330" role="img" aria-labelledby="oc-t oc-d" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="14">
+<title id="oc-t">Ocho cajones y una sola llave: cómo crece la amplitud buena</title>
+<desc id="oc-d">Cuatro gráficos de ocho barras, una por cajón; la llave está en el sexto. Uno: las ocho barras miden 0,35 y cada cajón tiene un 12,5 por ciento. Dos: la consulta pone hacia abajo la barra del sexto, y los porcentajes no cambian. Tres: al mezclarse, la del sexto sube a 0,88, un 78,1 por ciento, y las demás bajan a 0,18, un 3,1 por ciento. Cuatro: tras otra consulta y otra mezcla, la del sexto mide 0,97, un 94,5 por ciento, y las demás quedan en menos 0,09, un 0,8 por ciento.</desc>
+<g fill="currentColor">
+<text x="110" y="24" text-anchor="middle" font-size="15" font-weight="600">1. Al empezar</text>
+<line x1="20" y1="165" x2="200" y2="165" stroke="currentColor" stroke-width="1.2"/>
+<rect x="25" y="126.8" width="16" height="38.2" fill="#7a7a7a"/>
+<text x="33" y="222" text-anchor="middle" font-size="12">1</text>
+<rect x="47" y="126.8" width="16" height="38.2" fill="#7a7a7a"/>
+<text x="55" y="222" text-anchor="middle" font-size="12">2</text>
+<rect x="69" y="126.8" width="16" height="38.2" fill="#7a7a7a"/>
+<text x="77" y="222" text-anchor="middle" font-size="12">3</text>
+<rect x="91" y="126.8" width="16" height="38.2" fill="#7a7a7a"/>
+<text x="99" y="222" text-anchor="middle" font-size="12">4</text>
+<rect x="113" y="126.8" width="16" height="38.2" fill="#7a7a7a"/>
+<text x="121" y="222" text-anchor="middle" font-size="12">5</text>
+<rect x="135" y="126.8" width="16" height="38.2" fill="#3b7dd8"/>
+<text x="143" y="222" text-anchor="middle" font-size="12" font-weight="600">6</text>
+<rect x="157" y="126.8" width="16" height="38.2" fill="#7a7a7a"/>
+<text x="165" y="222" text-anchor="middle" font-size="12">7</text>
+<rect x="179" y="126.8" width="16" height="38.2" fill="#7a7a7a"/>
+<text x="187" y="222" text-anchor="middle" font-size="12">8</text>
+<text x="110" y="250" text-anchor="middle" font-size="14" font-weight="600">El 6: 12,5 %</text>
+<text x="110" y="268" text-anchor="middle" font-size="12.5">cada uno de los demás: 12,5 %</text>
+<text x="110" y="294" text-anchor="middle" font-size="12.5">las ocho, iguales</text>
+<text x="317" y="24" text-anchor="middle" font-size="15" font-weight="600">2. La consulta</text>
+<line x1="227" y1="165" x2="407" y2="165" stroke="currentColor" stroke-width="1.2"/>
+<rect x="232" y="126.8" width="16" height="38.2" fill="#7a7a7a"/>
+<text x="240" y="222" text-anchor="middle" font-size="12">1</text>
+<rect x="254" y="126.8" width="16" height="38.2" fill="#7a7a7a"/>
+<text x="262" y="222" text-anchor="middle" font-size="12">2</text>
+<rect x="276" y="126.8" width="16" height="38.2" fill="#7a7a7a"/>
+<text x="284" y="222" text-anchor="middle" font-size="12">3</text>
+<rect x="298" y="126.8" width="16" height="38.2" fill="#7a7a7a"/>
+<text x="306" y="222" text-anchor="middle" font-size="12">4</text>
+<rect x="320" y="126.8" width="16" height="38.2" fill="#7a7a7a"/>
+<text x="328" y="222" text-anchor="middle" font-size="12">5</text>
+<rect x="342" y="165.0" width="16" height="38.2" fill="#3b7dd8"/>
+<text x="350" y="222" text-anchor="middle" font-size="12" font-weight="600">6</text>
+<rect x="364" y="126.8" width="16" height="38.2" fill="#7a7a7a"/>
+<text x="372" y="222" text-anchor="middle" font-size="12">7</text>
+<rect x="386" y="126.8" width="16" height="38.2" fill="#7a7a7a"/>
+<text x="394" y="222" text-anchor="middle" font-size="12">8</text>
+<text x="317" y="250" text-anchor="middle" font-size="14" font-weight="600">El 6: 12,5 %</text>
+<text x="317" y="268" text-anchor="middle" font-size="12.5">cada uno de los demás: 12,5 %</text>
+<text x="317" y="294" text-anchor="middle" font-size="12.5">el bueno cambia de signo;</text>
+<text x="317" y="311" text-anchor="middle" font-size="12.5">mirar ahora no sirve</text>
+<text x="524" y="24" text-anchor="middle" font-size="15" font-weight="600">3. Se mezclan</text>
+<line x1="434" y1="165" x2="614" y2="165" stroke="currentColor" stroke-width="1.2"/>
+<rect x="439" y="145.9" width="16" height="19.1" fill="#7a7a7a"/>
+<text x="447" y="222" text-anchor="middle" font-size="12">1</text>
+<rect x="461" y="145.9" width="16" height="19.1" fill="#7a7a7a"/>
+<text x="469" y="222" text-anchor="middle" font-size="12">2</text>
+<rect x="483" y="145.9" width="16" height="19.1" fill="#7a7a7a"/>
+<text x="491" y="222" text-anchor="middle" font-size="12">3</text>
+<rect x="505" y="145.9" width="16" height="19.1" fill="#7a7a7a"/>
+<text x="513" y="222" text-anchor="middle" font-size="12">4</text>
+<rect x="527" y="145.9" width="16" height="19.1" fill="#7a7a7a"/>
+<text x="535" y="222" text-anchor="middle" font-size="12">5</text>
+<rect x="549" y="69.5" width="16" height="95.5" fill="#3b7dd8"/>
+<text x="557" y="222" text-anchor="middle" font-size="12" font-weight="600">6</text>
+<rect x="571" y="145.9" width="16" height="19.1" fill="#7a7a7a"/>
+<text x="579" y="222" text-anchor="middle" font-size="12">7</text>
+<rect x="593" y="145.9" width="16" height="19.1" fill="#7a7a7a"/>
+<text x="601" y="222" text-anchor="middle" font-size="12">8</text>
+<text x="524" y="250" text-anchor="middle" font-size="14" font-weight="600">El 6: 78,1 %</text>
+<text x="524" y="268" text-anchor="middle" font-size="12.5">cada uno de los demás: 3,1 %</text>
+<text x="524" y="294" text-anchor="middle" font-size="12.5">los malos se anulan en parte</text>
+<text x="524" y="311" text-anchor="middle" font-size="12.5">y el bueno crece</text>
+<text x="731" y="24" text-anchor="middle" font-size="15" font-weight="600">4. Otra vuelta</text>
+<line x1="641" y1="165" x2="821" y2="165" stroke="currentColor" stroke-width="1.2"/>
+<rect x="646" y="165.0" width="16" height="9.5" fill="#7a7a7a"/>
+<text x="654" y="222" text-anchor="middle" font-size="12">1</text>
+<rect x="668" y="165.0" width="16" height="9.5" fill="#7a7a7a"/>
+<text x="676" y="222" text-anchor="middle" font-size="12">2</text>
+<rect x="690" y="165.0" width="16" height="9.5" fill="#7a7a7a"/>
+<text x="698" y="222" text-anchor="middle" font-size="12">3</text>
+<rect x="712" y="165.0" width="16" height="9.5" fill="#7a7a7a"/>
+<text x="720" y="222" text-anchor="middle" font-size="12">4</text>
+<rect x="734" y="165.0" width="16" height="9.5" fill="#7a7a7a"/>
+<text x="742" y="222" text-anchor="middle" font-size="12">5</text>
+<rect x="756" y="60.0" width="16" height="105.0" fill="#3b7dd8"/>
+<text x="764" y="222" text-anchor="middle" font-size="12" font-weight="600">6</text>
+<rect x="778" y="165.0" width="16" height="9.5" fill="#7a7a7a"/>
+<text x="786" y="222" text-anchor="middle" font-size="12">7</text>
+<rect x="800" y="165.0" width="16" height="9.5" fill="#7a7a7a"/>
+<text x="808" y="222" text-anchor="middle" font-size="12">8</text>
+<text x="731" y="250" text-anchor="middle" font-size="14" font-weight="600">El 6: 94,5 %</text>
+<text x="731" y="268" text-anchor="middle" font-size="12.5">cada uno de los demás: 0,8 %</text>
+<text x="731" y="294" text-anchor="middle" font-size="12.5">otra consulta y otra mezcla</text>
+</g>
+</svg>

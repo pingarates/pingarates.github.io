@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 360" role="img" aria-labelledby="em-t em-d" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="14">
+<title id="em-t">Encontrar el error sin mirar las monedas</title>
+<desc id="em-d">A la izquierda, tres monedas que deberían ser iguales y dos preguntas: si coinciden la primera y la segunda, y si coinciden la segunda y la tercera. Sí y sí: no hay error. No y sí: falló la primera. No y no: falló la segunda. Sí y no: falló la tercera. A la derecha, el error por ronda en el procesador de Google: 0,65 por ciento con 17 cúbits, 0,30 con 49 y 0,14 con 97.</desc>
+<g fill="currentColor">
+<text x="14" y="24" text-anchor="start" font-size="16" font-weight="600">1. Dos preguntas señalan la que falla</text>
+<text x="85" y="52" text-anchor="middle" font-size="13">las monedas</text>
+<text x="225" y="52" text-anchor="middle" font-size="13" font-weight="600">¿1 = 2?</text>
+<text x="305" y="52" text-anchor="middle" font-size="13" font-weight="600">¿2 = 3?</text>
+<text x="400" y="52" text-anchor="middle" font-size="13">conclusión</text>
+<circle cx="40" cy="90" r="18" fill="#7a7a7a"/>
+<text x="40" y="95" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">?</text>
+<circle cx="86" cy="90" r="18" fill="#7a7a7a"/>
+<text x="86" y="95" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">?</text>
+<circle cx="132" cy="90" r="18" fill="#7a7a7a"/>
+<text x="132" y="95" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">?</text>
+<text x="225" y="95" text-anchor="middle" font-size="15" font-weight="600" fill="#3a9b5c">sí</text>
+<text x="305" y="95" text-anchor="middle" font-size="15" font-weight="600" fill="#3a9b5c">sí</text>
+<text x="400" y="95" text-anchor="middle" font-size="14">todo bien</text>
+<circle cx="40" cy="148" r="18" fill="#7a7a7a" stroke="#cf4b3f" stroke-width="5"/>
+<text x="40" y="153" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">?</text>
+<circle cx="86" cy="148" r="18" fill="#7a7a7a"/>
+<text x="86" y="153" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">?</text>
+<circle cx="132" cy="148" r="18" fill="#7a7a7a"/>
+<text x="132" y="153" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">?</text>
+<text x="225" y="153" text-anchor="middle" font-size="15" font-weight="600" fill="#cf4b3f">no</text>
+<text x="305" y="153" text-anchor="middle" font-size="15" font-weight="600" fill="#3a9b5c">sí</text>
+<text x="400" y="153" text-anchor="middle" font-size="14">falló la 1</text>
+<circle cx="40" cy="206" r="18" fill="#7a7a7a"/>
+<text x="40" y="211" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">?</text>
+<circle cx="86" cy="206" r="18" fill="#7a7a7a" stroke="#cf4b3f" stroke-width="5"/>
+<text x="86" y="211" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">?</text>
+<circle cx="132" cy="206" r="18" fill="#7a7a7a"/>
+<text x="132" y="211" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">?</text>
+<text x="225" y="211" text-anchor="middle" font-size="15" font-weight="600" fill="#cf4b3f">no</text>
+<text x="305" y="211" text-anchor="middle" font-size="15" font-weight="600" fill="#cf4b3f">no</text>
+<text x="400" y="211" text-anchor="middle" font-size="14">falló la 2</text>
+<circle cx="40" cy="264" r="18" fill="#7a7a7a"/>
+<text x="40" y="269" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">?</text>
+<circle cx="86" cy="264" r="18" fill="#7a7a7a"/>
+<text x="86" y="269" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">?</text>
+<circle cx="132" cy="264" r="18" fill="#7a7a7a" stroke="#cf4b3f" stroke-width="5"/>
+<text x="132" y="269" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">?</text>
+<text x="225" y="269" text-anchor="middle" font-size="15" font-weight="600" fill="#3a9b5c">sí</text>
+<text x="305" y="269" text-anchor="middle" font-size="15" font-weight="600" fill="#cf4b3f">no</text>
+<text x="400" y="269" text-anchor="middle" font-size="14">falló la 3</text>
+<text x="14" y="318" text-anchor="start" font-size="13">En las cuatro filas, el color sigue sin saberse.</text>
+<text x="14" y="336" text-anchor="start" font-size="13">El borde rojo marca la moneda que ha fallado.</text>
+<line x1="470" y1="14" x2="470" y2="345" stroke="#7a7a7a" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="490" y="24" text-anchor="start" font-size="16" font-weight="600">2. Cuantos más cúbits, menos error</text>
+<rect x="515" y="75" width="64" height="195" fill="#3b7dd8"/>
+<text x="547" y="67" text-anchor="middle" font-size="14" font-weight="600">0,65 %</text>
+<text x="547" y="290" text-anchor="middle" font-size="13">17 cúbits</text>
+<rect x="620" y="179.1" width="64" height="90.9" fill="#3b7dd8"/>
+<text x="652" y="171.1" text-anchor="middle" font-size="14" font-weight="600">0,30 %</text>
+<text x="652" y="290" text-anchor="middle" font-size="13">49 cúbits</text>
+<rect x="725" y="227.1" width="64" height="42.9" fill="#3b7dd8"/>
+<text x="757" y="219.1" text-anchor="middle" font-size="14" font-weight="600">0,14 %</text>
+<text x="757" y="290" text-anchor="middle" font-size="13">97 cúbits</text>
+<line x1="500" y1="270" x2="815" y2="270" stroke="currentColor" stroke-width="1.2"/>
+<text x="657" y="318" text-anchor="middle" font-size="13">error en cada ronda de corrección</text>
+<text x="657" y="336" text-anchor="middle" font-size="13">(procesador Willow de Google, 2024)</text>
+</g>
+</svg>
