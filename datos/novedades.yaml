@@ -1,5 +1,6 @@
 # Novedades de la página que no son artículos: secciones nuevas y cambios en la base.
 # Salen arriba a la derecha (barra lateral) y en /novedades/. Tipos: Sección, Base.
+- {fecha: 2027-01-01, tipo: Base, texto: "Qué es un cúbit, explicado de nuevo: un interruptor, una flecha que gira y cómo se distinguen", enlace: /conceptos/cubit/}
 - {fecha: 2027-01-01, tipo: Base, texto: "Parte nueva: la computación cuántica, en tres capítulos. Qué es un cúbit, qué está demostrado y qué prometido, y si calcula en muchos mundos", enlace: /libro/como-calcula/}
 - {fecha: 2026-12-27, tipo: Base, texto: "Capítulo nuevo: ¿tiene todo una causa? ¿Y es la función de onda una cosa o una ley?", enlace: /libro/causas-leyes/}
 - {fecha: 2026-12-27, tipo: Base, texto: "Al día con lo último: nueve trabajos de 2026 sobre qué es real, los otros mundos y el amigo de Wigner", enlace: /conceptos/realidad-onda/}
