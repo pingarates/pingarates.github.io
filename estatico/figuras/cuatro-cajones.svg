@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 330" role="img" aria-labelledby="cc-t cc-d" font-family="'IBM Plex Sans', Arial, sans-serif" font-size="14">
+<title id="cc-t">Cuatro cajones y una sola pregunta</title>
+<desc id="cc-d">Tres gráficos de barras con los cuatro cajones. Al empezar, las cuatro barras valen un medio. Después de preguntar, la del cajón 3 vale menos un medio y las demás siguen igual. Después de mezclar, la del cajón 3 vale 1 y las demás, 0.</desc>
+<g fill="currentColor">
+<text x="145" y="26" text-anchor="middle" font-size="17" font-weight="600">1. Al empezar</text>
+<text x="145" y="48" text-anchor="middle" font-size="14">todos iguales</text>
+<line x1="30" y1="190" x2="260" y2="190" stroke="currentColor" stroke-width="1.5"/>
+<rect x="44" y="140" width="40" height="50" fill="#7a7a7a"/>
+<text x="64" y="132" text-anchor="middle" font-size="15" font-weight="600">½</text>
+<text x="64" y="280" text-anchor="middle" font-size="14">1</text>
+<rect x="98" y="140" width="40" height="50" fill="#7a7a7a"/>
+<text x="118" y="132" text-anchor="middle" font-size="15" font-weight="600">½</text>
+<text x="118" y="280" text-anchor="middle" font-size="14">2</text>
+<rect x="152" y="140" width="40" height="50" fill="#3a9b5c"/>
+<text x="172" y="132" text-anchor="middle" font-size="15" font-weight="600">½</text>
+<text x="172" y="280" text-anchor="middle" font-size="14" font-weight="600" fill="#3a9b5c">3</text>
+<rect x="206" y="140" width="40" height="50" fill="#7a7a7a"/>
+<text x="226" y="132" text-anchor="middle" font-size="15" font-weight="600">½</text>
+<text x="226" y="280" text-anchor="middle" font-size="14">4</text>
+<text x="145" y="312" text-anchor="middle" font-size="14.5" font-weight="600">Si mira: 25 % cada uno</text>
+<line x1="268" y1="170" x2="290" y2="170" stroke="#7a7a7a" stroke-width="2.5"/>
+<polygon points="298.0,170.0 289.0,165.7 289.0,174.3" fill="#7a7a7a"/>
+<text x="420" y="26" text-anchor="middle" font-size="17" font-weight="600">2. Pregunta</text>
+<text x="420" y="48" text-anchor="middle" font-size="14">el cajón 3 cambia de signo</text>
+<line x1="305" y1="190" x2="535" y2="190" stroke="currentColor" stroke-width="1.5"/>
+<rect x="319" y="140" width="40" height="50" fill="#7a7a7a"/>
+<text x="339" y="132" text-anchor="middle" font-size="15" font-weight="600">½</text>
+<text x="339" y="280" text-anchor="middle" font-size="14">1</text>
+<rect x="373" y="140" width="40" height="50" fill="#7a7a7a"/>
+<text x="393" y="132" text-anchor="middle" font-size="15" font-weight="600">½</text>
+<text x="393" y="280" text-anchor="middle" font-size="14">2</text>
+<rect x="427" y="190" width="40" height="50" fill="#3a9b5c"/>
+<text x="447" y="258" text-anchor="middle" font-size="15" font-weight="600">−½</text>
+<text x="447" y="280" text-anchor="middle" font-size="14" font-weight="600" fill="#3a9b5c">3</text>
+<rect x="481" y="140" width="40" height="50" fill="#7a7a7a"/>
+<text x="501" y="132" text-anchor="middle" font-size="15" font-weight="600">½</text>
+<text x="501" y="280" text-anchor="middle" font-size="14">4</text>
+<text x="420" y="312" text-anchor="middle" font-size="14.5" font-weight="600">Si mira: 25 % cada uno</text>
+<line x1="543" y1="170" x2="565" y2="170" stroke="#7a7a7a" stroke-width="2.5"/>
+<polygon points="573.0,170.0 564.0,165.7 564.0,174.3" fill="#7a7a7a"/>
+<text x="695" y="26" text-anchor="middle" font-size="17" font-weight="600">3. Mezcla</text>
+<text x="695" y="48" text-anchor="middle" font-size="14">los demás se anulan</text>
+<line x1="580" y1="190" x2="810" y2="190" stroke="currentColor" stroke-width="1.5"/>
+<text x="614" y="182" text-anchor="middle" font-size="15" font-weight="600">0</text>
+<text x="614" y="280" text-anchor="middle" font-size="14">1</text>
+<text x="668" y="182" text-anchor="middle" font-size="15" font-weight="600">0</text>
+<text x="668" y="280" text-anchor="middle" font-size="14">2</text>
+<rect x="702" y="90" width="40" height="100" fill="#3a9b5c"/>
+<text x="722" y="82" text-anchor="middle" font-size="15" font-weight="600">1</text>
+<text x="722" y="280" text-anchor="middle" font-size="14" font-weight="600" fill="#3a9b5c">3</text>
+<text x="776" y="182" text-anchor="middle" font-size="15" font-weight="600">0</text>
+<text x="776" y="280" text-anchor="middle" font-size="14">4</text>
+<text x="695" y="312" text-anchor="middle" font-size="14.5" font-weight="600">Si mira: cajón 3, seguro</text>
+</g>
+</svg>
