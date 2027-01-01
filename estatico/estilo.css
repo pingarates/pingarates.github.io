@@ -111,6 +111,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.2;text-wrap:bala
 .prosa{font-size:18px;line-height:1.7;margin-top:28px}
 .prosa h2{font-size:28px;margin:40px 0 12px}.prosa h3{font-size:22px;margin:32px 0 8px}
 .prosa a{color:var(--azul);text-decoration:underline;text-underline-offset:3px}
+.principal li,.principal p{overflow-wrap:anywhere}
 .prosa figure{margin:28px 0}.prosa figure img{max-width:100%;height:auto;display:block;margin:0 auto;background:#fff;border-radius:10px;padding:8px}
 .prosa figcaption{font-size:14px;color:var(--tenue);text-align:center;margin-top:8px}
 .prosa blockquote{margin:24px 0;padding:4px 20px;border-left:4px solid var(--oro);color:var(--tinta2)}
